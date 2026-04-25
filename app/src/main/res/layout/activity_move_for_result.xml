@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".MoveForResultActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:text="Pilih Tim Sepak Bola Kesukaanmu"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white" />
+
+        <RadioGroup
+            android:id="@+id/rg_club"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Barcelona -->
+            <RadioButton
+                android:id="@+id/rb_Barcelona"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginBottom="16dp"
+                android:buttonTint="@android:color/black"
+                android:drawableStart="@drawable/barselona_fiks"
+                android:drawablePadding="20dp"
+                android:gravity="center_vertical"
+                android:padding="12dp"
+                android:text="Barcelona"
+                android:textSize="16sp" />
+
+            <!-- Arsenal -->
+            <RadioButton
+                android:id="@+id/rb_Arsenal"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginBottom="16dp"
+                android:buttonTint="@android:color/black"
+                android:drawableStart="@drawable/arsenal_fiks"
+                android:drawablePadding="20dp"
+                android:gravity="center_vertical"
+                android:padding="12dp"
+                android:text="Arsenal"
+                android:textSize="16sp" />
+
+            <!-- AC Milan -->
+            <RadioButton
+                android:id="@+id/rb_Ac_Milan"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginBottom="16dp"
+                android:buttonTint="@android:color/black"
+                android:drawableStart="@drawable/ac_milan_fiks"
+                android:drawablePadding="20dp"
+                android:gravity="center_vertical"
+                android:padding="12dp"
+                android:text="AC Milan"
+                android:textSize="16sp" />
+
+            <!-- Napoli -->
+            <RadioButton
+                android:id="@+id/rb_Napoli"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginBottom="16dp"
+                android:buttonTint="@android:color/black"
+                android:drawableStart="@drawable/napoli_fiks"
+                android:drawablePadding="20dp"
+                android:gravity="center_vertical"
+                android:padding="12dp"
+                android:text="Napoli"
+                android:textSize="16sp" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btn_choose"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:padding="12dp"
+            android:text="Pilih Klub Favorit"
+            android:textAllCaps="false" />
+
+    </LinearLayout>
+
+</ScrollView>
